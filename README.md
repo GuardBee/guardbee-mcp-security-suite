@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Development continues in [`packages/security-suite`](https://github.com/GuardBee/guardbee-mcp/tree/main/packages/security-suite) in the [GuardBee/guardbee-mcp](https://github.com/GuardBee/guardbee-mcp) monorepo, published as [`@guardbee/security-suite`](https://www.npmjs.com/package/@guardbee/security-suite). Issues, releases and security fixes are there; this copy is not updated.
+
 # @guardbee/security-suite
 
 [![npm version](https://img.shields.io/npm/v/@guardbee/security-suite.svg)](https://www.npmjs.com/package/@guardbee/security-suite)
